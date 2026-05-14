@@ -1,0 +1,18 @@
+{
+  "name": "free-claude-code-with-nim",
+  "version": "1.0.0",
+  "description": "NVIDIA NIM Bridge for Claude Code CLI",
+  "main": "nim_bridge.js",
+  "scripts": {
+    "start": "node nim_bridge.js"
+  },
+  "keywords": [
+    "claude",
+    "nim",
+    "nvidia",
+    "bridge",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
