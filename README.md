@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/License-MIT-green.svg) ![Node.js](https://img.shields.io/badge/Node.js-18%2B-blue.svg) ![Status](https://img.shields.io/badge/Status-Stable-brightgreen.svg) ![Stars](https://img.shields.io/github/stars/sunilkumar770/free-claude-code-with-nim?style=social) ![Forks](https://img.shields.io/github/forks/sunilkumar770/free-claude-code-with-nim?style=social)
+
 # Free Claude Code with NIM
 
 A lightweight Node.js bridge to run **Claude Code CLI** using **NVIDIA NIM** (Llama 3.1, Qwen, etc.) for free.
