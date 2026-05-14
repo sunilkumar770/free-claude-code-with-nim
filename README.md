@@ -2,7 +2,7 @@
 
 # Free Claude Code with NIM
 
-A lightweight Node.js bridge to run **Claude Code CLI** using **NVIDIA NIM** (Llama 3.1, Qwen, etc.) for free.
+A lightweight Node.js bridge to run **Claude Code CLI** using **NVIDIA NIM** (kimi k2.6,minimax 2.7, Qwen, etc.) for free.
 
 ## Features
 - Bypasses Anthropic API billing by routing requests to NVIDIA NIM.
